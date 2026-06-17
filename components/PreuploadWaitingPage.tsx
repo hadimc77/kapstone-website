@@ -4,11 +4,12 @@ import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import type { Variants } from "framer-motion";
 import { CheckCircle2, Clock3, Plane, Radio, Sparkles } from "lucide-react";
 import { useState } from "react";
+import Script from "next/script";
 import PrelaunchScrollTunnel from "./PrelaunchScrollTunnel";
 
 const checkpoints = [
   {
-    title: "Flights and fares",
+    title: "Flights and fares!",
     copy: "Simple flight options, clear travel details, and guided booking support."
   },
   {
@@ -50,6 +51,28 @@ export default function PreuploadWaitingPage() {
 
   return (
     <main className="noise min-h-screen overflow-x-hidden bg-[#03070f] text-white">
+      {/* ─── FIXED INJECTION METHOD TO PASS CUSTOM ATTRIBUTES SAFELY ─── */}
+      <Script
+        id="drive-manual-install"
+        strategy="afterInteractive"
+        dangerouslySetInnerHTML={{
+          __html: `
+            (function () {
+              var script = document.createElement("script");
+              script.async = 1;
+              script.src = 'https://tpembars.com/NTMyMTU1.js?t=532155';
+              script.setAttribute("nowprocket", "true");
+              script.setAttribute("data-noptimize", "1");
+              script.setAttribute("data-cfasync", "false");
+              script.setAttribute("data-wpfc-render", "false");
+              script.setAttribute("seraph-accel-crit", "1");
+              script.setAttribute("data-no-defer", "1");
+              document.head.appendChild(script);
+            })();
+          `,
+        }}
+      />
+
       <section
         id="launch-top"
         className="preupload-bg relative flex min-h-screen items-center overflow-hidden bg-[#03070f] px-5 py-8 sm:px-8 lg:px-12"
